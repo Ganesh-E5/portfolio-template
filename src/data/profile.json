@@ -1,0 +1,45 @@
+{
+  "name": "Ganesh",
+  "role": "MERN Stack Developer",
+  "location": "Hyderabad, Telangana",
+  "headline": "CSE student who builds full-stack web apps with the MERN stack.",
+  "bio": [
+    "I'm a B.Tech Computer Science student at Vignan Institute of Technology and Science, Hyderabad. I enjoy building web applications with React, Node.js, Express and MongoDB."
+  ],
+  "avatar": "/images/profile.jpeg",
+  "primaryButton": {
+    "label": "View my work",
+    "href": "#projects"
+  },
+  "resume": {
+    "label": "Resume",
+    "url": "https://drive.google.com/file/d/1PeV5rvM0owGp2LXsBHbVKP2w7IWyh3yQ/view?usp=drive_link"
+  },
+  "connectIntro": "Have a question or want to work together? Send me an email or find me on the links below.",
+  "contacts": [
+    {
+      "label": "ganeshchoudary2004@gmail.com",
+      "href": "mailto:ganeshchoudary2004@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "+91 75697 84544",
+      "href": "tel:+917569784544",
+      "icon": "phone"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://linkedin.com/in/ganesh-choudary",
+      "icon": "linkedin",
+      "iconOnlyMobile": true
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Ganesh-E5",
+      "icon": "github",
+      "iconOnlyMobile": true
+    }
+  ],
+  "footer": "© 2026 Ganesh",
+  "favicon": "/favicon.svg"
+}

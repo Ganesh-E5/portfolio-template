@@ -1,0 +1,14 @@
+[
+  {
+    "institution": "Vignan Institute of Technology and Science",
+    "degree": "Bachelor of Technology in Computer Science and Engineering",
+    "score": { "label": "CGPA", "value": "9.02" },
+    "period": "Sep 2023 – Apr 2027"
+  },
+  {
+    "institution": "Sri Nagarjuna Junior College",
+    "degree": "Intermediate (MPC)",
+    "score": { "label": "Percentage", "value": "96.3%" },
+    "period": "Jul 2021 – Mar 2023"
+  }
+]

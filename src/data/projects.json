@@ -1,0 +1,32 @@
+[
+  {
+    "title": "FreshCart",
+    "subtitle": "MERN grocery e-commerce platform",
+    "description": "Grocery e-commerce app with Razorpay payments, transactional checkout and an admin dashboard.",
+    "tech": ["MongoDB", "Express", "React", "Node.js", "Razorpay"],
+    "links": [
+      { "label": "Live site", "href": "https://fresh-cart-dun-one.vercel.app/" },
+      { "label": "Source code", "href": "https://github.com/Ganesh-E5/fresh-cart" }
+    ]
+  },
+  {
+    "title": "LocalConnect",
+    "subtitle": "Community service management web app",
+    "description": "Platform that connects users with local service providers for on-site services.",
+    "tech": ["MongoDB", "Express", "React", "JWT"],
+    "links": [
+      { "label": "Live site", "href": "https://local-connect-three.vercel.app/" },
+      { "label": "Source code", "href": "https://github.com/Ganesh-E5/LocalConnect" }
+    ]
+  },
+  {
+    "title": "TaskFlow",
+    "subtitle": "Full-stack task management app",
+    "description": "Task manager with OTP-verified login, rate limiting and filterable task lists.",
+    "tech": ["MongoDB", "Express", "React", "Resend"],
+    "links": [
+      { "label": "Live site", "href": "https://task-flow-alpha-wheat.vercel.app/"},
+      { "label": "Source code", "href": "https://github.com/Ganesh-E5/task-flow" }
+    ]
+  }
+]
