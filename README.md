@@ -2,6 +2,8 @@
 
 A clean, responsive portfolio built with **React**, **Vite** and **Tailwind CSS**. You only edit a few JSON files to make it yours. No need to touch the layout code.
 
+**[Live demo](https://ganesh-choudary.vercel.app/)**
+
 If this helped you, a star on the repo means a lot.
 
 ## Features
