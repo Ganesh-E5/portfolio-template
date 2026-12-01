@@ -18,8 +18,8 @@ You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
 # 1. Get the code (click "Use this template" on GitHub, or clone it)
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/Ganesh-E5/portfolio-template.git
+cd portfolio-template
 
 # 2. Install dependencies
 npm install
