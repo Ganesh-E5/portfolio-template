@@ -162,6 +162,7 @@ function Intro({ section }) {
         <img
           src={profile.avatar}
           alt={profile.name}
+          decoding="async"
           className="aspect-square w-48 rounded-full object-cover md:w-72"
         />
         <h1 className="font-name mt-3 text-4xl font-bold md:text-6xl">{profile.name}</h1>

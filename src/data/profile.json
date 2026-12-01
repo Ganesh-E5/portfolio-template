@@ -6,7 +6,7 @@
   "bio": [
     "I'm a B.Tech Computer Science student at Vignan Institute of Technology and Science, Hyderabad. I enjoy building web applications with React, Node.js, Express and MongoDB."
   ],
-  "avatar": "/images/profile.jpeg",
+  "avatar": "/images/profile.webp",
   "primaryButton": {
     "label": "View my work",
     "href": "#projects"
